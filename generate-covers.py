@@ -11,7 +11,7 @@ import os
 # Configuration
 JSON_FILE = "dreamcastgames.json"
 OUTPUT_HTML = "index.html"
-PLACEHOLDER_IMAGE = "https://raw.githubusercontent.com/igiteam/Dreamcast-covers/refs/heads/master/Dreamcast-cover-default.png"
+PLACEHOLDER_IMAGE = "https://raw.githubusercontent.com/igiteam/Dreamcast-covers/refs/heads/master/dreamcast-cover-default.png"
 RAW_BASE_URL = "https://raw.githubusercontent.com/igiteam/Dreamcast-covers/tree/master/Named_Boxarts"
 
 
